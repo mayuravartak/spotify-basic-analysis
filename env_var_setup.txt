@@ -1,0 +1,9 @@
+How to permenantly (system wide) add environment vairables
+Use: Required to add client_id and client_secret
+
+1. Search 'Environment Variables'
+2. Go to 'Environment Variables'
+3. Under 'User Variables' click 'New'
+4. Fill in the variable name and the value.
+5. Click 'Ok' and restart your terminal.
+6. Verify in cmd echo %variable_name%

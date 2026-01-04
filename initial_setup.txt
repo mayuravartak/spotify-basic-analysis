@@ -1,0 +1,2 @@
+1. Spotipy documentation: https://spotipy.readthedocs.io/en/2.25.2/#
+2. Login to spotify: https://developer.spotify.com/ <- create an app.
